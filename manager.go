@@ -10,10 +10,10 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/certusone/yubihsm-go/authkey"
-	"github.com/certusone/yubihsm-go/commands"
-	"github.com/certusone/yubihsm-go/connector"
-	"github.com/certusone/yubihsm-go/securechannel"
+	"github.com/KaivorLabs/yubihsm-go/authkey"
+	"github.com/KaivorLabs/yubihsm-go/commands"
+	"github.com/KaivorLabs/yubihsm-go/connector"
+	"github.com/KaivorLabs/yubihsm-go/securechannel"
 )
 
 type (

@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/certusone/yubihsm-go/authkey"
-	"github.com/certusone/yubihsm-go/connector"
+	"github.com/KaivorLabs/yubihsm-go/authkey"
+	"github.com/KaivorLabs/yubihsm-go/connector"
 )
 
 type sessionLogSink chan string

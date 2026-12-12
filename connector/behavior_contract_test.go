@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/certusone/yubihsm-go/commands"
+	"github.com/KaivorLabs/yubihsm-go/commands"
 )
 
 func TestDefaultConnectorDoesNotInheritGlobalClient(t *testing.T) {

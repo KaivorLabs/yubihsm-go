@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/certusone/yubihsm-go/commands"
+	"github.com/KaivorLabs/yubihsm-go/commands"
 )
 
 type roundTripFunc func(*http.Request) (*http.Response, error)

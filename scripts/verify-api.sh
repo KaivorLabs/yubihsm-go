@@ -10,7 +10,7 @@ trap 'rm -rf "$tmp"' EXIT
 mkdir "$tmp/base"
 git archive "$base" | tar -x -C "$tmp/base"
 tool=golang.org/x/exp/cmd/apidiff@v0.0.0-20261112173441-d10d3b464990
-module=github.com/certusone/yubihsm-go
+module=github.com/KaivorLabs/yubihsm-go
 printf 'API tool: %s\nBase commit: %s\n' "$tool" "$base"
 (cd "$tmp/base" && go run "$tool" -m -w "$tmp/base.api" "$module")
 (cd "$root" && go run "$tool" -m -w "$tmp/current.api" "$module")

@@ -8,7 +8,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/certusone/yubihsm-go/commands"
+	"github.com/KaivorLabs/yubihsm-go/commands"
 )
 
 // Exercise the real local net/http transport, not a RoundTripper stub. The

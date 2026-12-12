@@ -3,10 +3,10 @@ package yubihsm_test
 import (
 	"testing"
 
-	yubihsm "github.com/certusone/yubihsm-go"
-	"github.com/certusone/yubihsm-go/commands"
-	"github.com/certusone/yubihsm-go/connector"
-	"github.com/certusone/yubihsm-go/securechannel"
+	yubihsm "github.com/KaivorLabs/yubihsm-go"
+	"github.com/KaivorLabs/yubihsm-go/commands"
+	"github.com/KaivorLabs/yubihsm-go/connector"
+	"github.com/KaivorLabs/yubihsm-go/securechannel"
 )
 
 // Compile-time source contracts from 3b1fcb9. These do NOT assert unchanged

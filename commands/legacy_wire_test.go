@@ -4,7 +4,7 @@ import (
 	"encoding/hex"
 	"testing"
 
-	"github.com/certusone/yubihsm-go/commands"
+	"github.com/KaivorLabs/yubihsm-go/commands"
 )
 
 func TestLegacyConstructorWireContracts(t *testing.T) {

@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/certusone/yubihsm-go/commands"
+	"github.com/KaivorLabs/yubihsm-go/commands"
 )
 
 func newResponseContractChannel(t *testing.T) (*SecureChannel, *emulatedHSMConnector) {

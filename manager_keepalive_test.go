@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/certusone/yubihsm-go/authkey"
-	"github.com/certusone/yubihsm-go/commands"
-	"github.com/certusone/yubihsm-go/connector"
+	"github.com/KaivorLabs/yubihsm-go/authkey"
+	"github.com/KaivorLabs/yubihsm-go/commands"
+	"github.com/KaivorLabs/yubihsm-go/connector"
 )
 
 // errors.Is is called by pingRoutine after SendEncryptedCommand returns. Wait

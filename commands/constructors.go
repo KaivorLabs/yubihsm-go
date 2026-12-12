@@ -6,7 +6,7 @@ import (
 	"errors"
 	"io"
 
-	"github.com/certusone/yubihsm-go/authkey"
+	"github.com/KaivorLabs/yubihsm-go/authkey"
 )
 
 // Constructor encodings below use binary.Write only with fixed-size values

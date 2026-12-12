@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/certusone/yubihsm-go/commands"
+	"github.com/KaivorLabs/yubihsm-go/commands"
 )
 
 // ErrInvalidResponseValueLength indicates a malformed connector status response.

@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/certusone/yubihsm-go/commands"
+	"github.com/KaivorLabs/yubihsm-go/commands"
 )
 
 type responseOverrideConnector struct {

@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/certusone/yubihsm-go/authkey"
+	"github.com/KaivorLabs/yubihsm-go/authkey"
 )
 
 func TestAuthenticationKeyOwnershipContract(t *testing.T) {

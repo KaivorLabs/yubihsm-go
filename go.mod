@@ -1,4 +1,4 @@
-module github.com/certusone/yubihsm-go
+module github.com/KaivorLabs/yubihsm-go
 
 go 1.27.3
 
